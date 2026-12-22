@@ -31,7 +31,7 @@ If this seems a little overwhelming to you then no need to stress, that’s also
 
 In order to start your basement makeover you have to get a building permit and pass inspection. No need to stress though, if you have a contractor they can handle the permitting process for you. Permitting can be confusing and a hassle for people that aren’t familiar with the process.
 
-If you decide to handle permitting on your own, then check out our [complete permitting guide](https://www.cidbasements.com/basement-content/blog/basement-remodeling-aurora-co-permit). The process includes purchasing a permit and then setting up an inspection conducted by a licensed professional so they can stop in to make sure everything is safe.
+If you decide to handle permitting on your own, then check out our [complete permitting guide](/blog/basement-remodeling-aurora-co-permit/). The process includes purchasing a permit and then setting up an inspection conducted by a licensed professional so they can stop in to make sure everything is safe.
 
 ### HVAC
 

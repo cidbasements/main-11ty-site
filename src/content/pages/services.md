@@ -12,7 +12,7 @@ As the only basement remodel contractor in the area with its very own custom woo
 
 ## Price
 
-You will find our price to be very reasonable and we may even find some ways to save you money. For more information about price, please read our blog on the estimating your [Denver basement finishing cost](https://www.cidbasements.com/basement-content/blog/what-average-cost-finish-basement-denver).
+You will find our price to be very reasonable and we may even find some ways to save you money. For more information about price, please read our blog on estimating your [South Metro Denver basement finishing cost](/blog/what-average-cost-finish-basement-denver/).
 
 [Custom Integrated Designs (LTD)](https://www.cidbasements.com/) believes in integrity and commitment to quality. We believe in complete training and knowledge of our company's commitment to excellence for all of our tradesmen. Our determination of finishing your project on time and on budget does not stop after you have signed the contract.
 
