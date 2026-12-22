@@ -11,7 +11,7 @@ Custom Integrated Designs specializes in custom basement design and **basement r
 
 Many homeowners in Bell Mountain Ranch and the Bear Dance golf community also consider CID to be their basement finishing contractor of choice.
 
-For examples of work that Jerry Vidmar has completed in your area, check out our [Castle Rock basement finishing videos](https://www.cidbasements.com/basement-content/castle-rock-basement-finishing-videos) page.
+For examples of work that Jerry Vidmar has completed in your area, check out our [Castle Rock basement finishing videos](/basement-videos/) page.
 
 To read feedback from our past basement remodel customers, just click over to our [testimonials](https://www.cidbasements.com/testimonials) page.
 

@@ -25,7 +25,7 @@ Trim, doors and plumbing products that are imported from China, Asia and South A
 
 Shortages and price increases have been felt across the board on building materials due to COVID19. Lowered production, short staffing and shipping delays due to increased scrutiny and screening in ports around the world have compounded to create higher costs and short supply.
 
-Basement remodel costs with COVID19 are averaging about $60 to $70 per square foot with this increase in material costs. To get a better understanding of how much it costs to remodel your basement in Denver, [read this blog](https://www.cidbasements.com/basement-content/blog/what-average-cost-finish-basement-denver) (while keeping in mind this increase in per square foot cost with COVID19).
+Basement remodel costs with COVID19 are averaging about $60 to $70 per square foot with this increase in material costs. To get a better understanding of how much it costs to remodel your basement in Denver, [read this blog](/blog/what-average-cost-finish-basement-denver/) (while keeping in mind this increase in per square foot cost with COVID19).
 
 #### Increased Demand for Home Remodeling
 

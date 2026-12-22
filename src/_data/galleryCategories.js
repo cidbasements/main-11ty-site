@@ -1,8 +1,5 @@
-const fs = require("fs");
-const path = require("path");
-const cheerio = require("cheerio");
-
-const HTML_ROOT = path.join(__dirname, "../../../html");
+// Photo lists live in galleryCategoryImages.json, keyed by category slug.
+const imagesBySlug = require("./galleryCategoryImages.json");
 
 const CATEGORIES = [
   { id: 2,  slug: "basement-architectural-details",    name: "Basement Architectural Details" },
@@ -18,32 +15,12 @@ const CATEGORIES = [
   { id: 6,  slug: "other",                             name: "Other" },
 ];
 
-function rewriteImagePath(src) {
-  src = src.replace(/\?itok=[^&?]+/, "");
-  src = src.replace(/\/sites\/default\/files\/styles\/cid_photo_gallery_thumbs\/public\/portfolio-picts\//, "/assets/images/thumbnails/portfolio-picts/");
-  src = src.replace(/\/sites\/default\/files\/styles\/[^/]+\/public\/portfolio-picts\//, "/assets/images/portfolio-picts/");
-  src = src.replace(/\/sites\/default\/files\/styles\/[^/]+\/public\//, "/assets/images/");
-  src = src.replace(/\/sites\/default\/files\//, "/assets/images/");
-  return src;
-}
-
 module.exports = function () {
   return CATEGORIES.map((cat) => {
-    const htmlFile = path.join(HTML_ROOT, "finished-basements", String(cat.id), "index.html");
-    const images = [];
-
-    if (fs.existsSync(htmlFile)) {
-      const $ = cheerio.load(fs.readFileSync(htmlFile, "utf8"));
-      $(".views-row").each((_, row) => {
-        const anchor = $(row).find("a.colorbox");
-        const img = $(row).find("img");
-        const fullSrc = rewriteImagePath(anchor.attr("href") || img.attr("src") || "");
-        const thumb = rewriteImagePath(img.attr("src") || "");
-        const alt = img.attr("alt") || "";
-        if (fullSrc) images.push({ src: fullSrc, thumb, alt });
-      });
+    const images = imagesBySlug[cat.slug];
+    if (!images || images.length === 0) {
+      throw new Error(`No photos for gallery category "${cat.slug}" in galleryCategoryImages.json`);
     }
-
     return { ...cat, images };
   });
 };
