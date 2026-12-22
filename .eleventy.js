@@ -9,16 +9,14 @@ module.exports = function(eleventyConfig) {
   // Passthrough copies
   eleventyConfig.addPassthroughCopy("src/assets/images");
   eleventyConfig.addPassthroughCopy("src/assets/js");
-  eleventyConfig.addPassthroughCopy({ "src/assets/css/main.css": "assets/css/main.css" });
   eleventyConfig.addPassthroughCopy("src/_redirects");
 
   // Dev server options
   eleventyConfig.setServerOptions({
     port: 8181,
+    // PostCSS writes the compiled CSS straight to _site, so reload when it changes
+    watch: ["_site/assets/css/**/*.css"],
   });
-
-  // Watch CSS for changes
-  eleventyConfig.addWatchTarget("src/assets/css/");
 
   // Collections
   eleventyConfig.addCollection("blog", function(collectionApi) {

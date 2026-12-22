@@ -1,6 +1,9 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ["./src/**/*.{njk,md,html,js}"],
+  // main.css has its own base styles; Tailwind's reset would strip list bullets,
+  // heading weights and default line heights from the existing design
+  corePlugins: { preflight: false },
   theme: {
     extend: {
       colors: {
